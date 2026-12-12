@@ -1,16 +1,35 @@
-## Hi there 👋
+# وكالة صُنع · Sonoa Agency
 
-<!--
-**sonoa-agency/sonoa-agency** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+تسويق إلكتروني وبرمجة للشركات الصغيرة والمتوسطة — الزقازيق، مصر.
 
-Here are some ideas to get you started:
+الموقع: [sonoa.online](https://sonoa.online)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## الريبوهات
+
+| الريبو | إيه ده |
+| --- | --- |
+| [rtl-landing-template](https://github.com/sonoa-agency/rtl-landing-template) | قالب صفحة هبوط عربية RTL بـ HTML/CSS/JS بدون أي اعتماديات |
+| [whatsapp-chatbot-demo](https://github.com/sonoa-agency/whatsapp-chatbot-demo) | ديمو شات بوت بأسلوب واتساب يعمل بالكامل داخل المتصفح |
+| [marketing-toolkit](https://github.com/sonoa-agency/marketing-toolkit) | أدوات Python لفرق التسويق: باني UTM، تقويم محتوى، حاسبة تفاعل |
+| [space-shooter-game](https://github.com/sonoa-agency/space-shooter-game) | لعبة تصويب فضائية بـ React + Canvas تتلعب في المتصفح |
+
+كل اللي هنا **شغلنا الداخلي** — قوالب وأدوات وديمو بنيناها وبنستخدمها، مش مشاريع عملاء.
+
+---
+
+# Sonoa Agency
+
+Digital marketing and software for small and medium businesses — Zagazig, Egypt.
+
+Website: [sonoa.online](https://sonoa.online)
+
+## Repositories
+
+| Repository | What it is |
+| --- | --- |
+| [rtl-landing-template](https://github.com/sonoa-agency/rtl-landing-template) | Arabic RTL landing page template in plain HTML/CSS/JS, zero dependencies |
+| [whatsapp-chatbot-demo](https://github.com/sonoa-agency/whatsapp-chatbot-demo) | A WhatsApp-style chatbot demo that runs entirely in the browser |
+| [marketing-toolkit](https://github.com/sonoa-agency/marketing-toolkit) | Python tools for marketing teams: UTM builder, content calendar, engagement calculator |
+| [space-shooter-game](https://github.com/sonoa-agency/space-shooter-game) | A top-down space shooter in React + Canvas, playable in the browser |
+
+Everything here is our **in-house work** — templates, tools and demos we built and use ourselves, not client projects.
