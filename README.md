@@ -1,6 +1,6 @@
 # وكالة صُنع · Sonoa Agency
 
-تسويق إلكتروني وبرمجة للشركات الصغيرة والمتوسطة — الزقازيق، مصر.
+تسويق إلكتروني وبرمجة للشركات الصغيرة والمتوسطة، الزقازيق، مصر.
 
 الموقع: [sonoa.online](https://sonoa.online)
 
@@ -13,13 +13,13 @@
 | [marketing-toolkit](https://github.com/sonoa-agency/marketing-toolkit) | أدوات Python لفرق التسويق: باني UTM، تقويم محتوى، حاسبة تفاعل |
 | [space-shooter-game](https://github.com/sonoa-agency/space-shooter-game) | لعبة تصويب فضائية بـ React + Canvas تتلعب في المتصفح |
 
-كل اللي هنا **شغلنا الداخلي** — قوالب وأدوات وديمو بنيناها وبنستخدمها، مش مشاريع عملاء.
+كل اللي هنا **شغلنا الداخلي**: قوالب وأدوات وديمو بنيناها وبنستخدمها، مش مشاريع عملاء.
 
 ---
 
 # Sonoa Agency
 
-Digital marketing and software for small and medium businesses — Zagazig, Egypt.
+Digital marketing and software for small and medium businesses, Zagazig, Egypt.
 
 Website: [sonoa.online](https://sonoa.online)
 
@@ -32,4 +32,4 @@ Website: [sonoa.online](https://sonoa.online)
 | [marketing-toolkit](https://github.com/sonoa-agency/marketing-toolkit) | Python tools for marketing teams: UTM builder, content calendar, engagement calculator |
 | [space-shooter-game](https://github.com/sonoa-agency/space-shooter-game) | A top-down space shooter in React + Canvas, playable in the browser |
 
-Everything here is our **in-house work** — templates, tools and demos we built and use ourselves, not client projects.
+Everything here is our **in-house work**: templates, tools and demos we built and use ourselves, not client projects.
